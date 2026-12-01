@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Virti </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="portrait" aria-label="Virti "></canvas>
+
+  <section id="dedication" aria-label="A personal note for Virti">
+    <p class="dedication-label"><span aria-hidden="true">✦</span> A LITTLE SOMETHING, JUST FOR YOU</p>
+    <h1>Virti<span class="dedication-heart" aria-hidden="true"> ♥</span></h1>
+    <p class="dedication-message">For the friend who makes ordinary days a little brighter.</p>
+    <p class="dedication-wish">Wishing you cozy moments, happy surprises, and all the Oreos you deserve.</p>
+  </section>
+
+  <div id="signature" aria-label="Virti with an Oreo cookie illustration">
+    <span>Virti</span>
+    <img src="oreo.svg" alt="Oreo cookie illustration" />
+  </div>
+
+  <!-- Shown only when no photo is embedded yet -->
+  <!-- <div id="welcome" hidden>
+    <h1>Animated ASCII Portrait</h1>
+    <p>Turn any photo into a living, breathing portrait made of characters.<br />
+       Your photo stays on your computer: nothing is uploaded.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+  </div> -->
+
+  <div id="toast" hidden></div>
+
+  <script src="portrait.js"></script>
+  <!-- Optional local override; the deployable default photo is configured in portrait.js. -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>

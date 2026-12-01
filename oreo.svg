@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Oreo-style chocolate sandwich cookie</title>
+  <defs>
+    <radialGradient id="cookie" cx="38%" cy="30%" r="72%">
+      <stop offset="0" stop-color="#343148"/>
+      <stop offset="0.72" stop-color="#171625"/>
+      <stop offset="1" stop-color="#090912"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(-12 60 60)">
+    <circle cx="60" cy="61" r="51" fill="#eee5d3"/>
+    <circle cx="60" cy="57" r="49" fill="url(#cookie)" stroke="#514d65" stroke-width="2"/>
+    <circle cx="60" cy="57" r="43" fill="none" stroke="#77738b" stroke-width="1.5" stroke-dasharray="2 3"/>
+    <circle cx="60" cy="57" r="35" fill="none" stroke="#514d65" stroke-width="2"/>
+    <path d="M60 31 65 43 78 44 68 53 71 66 60 59 49 66 52 53 42 44 55 43z"
+      fill="#77738b" opacity=".8"/>
+    <text x="60" y="78" text-anchor="middle" fill="#e3dfeb" font-family="Georgia,serif"
+      font-size="16" font-weight="700" letter-spacing="1">OREO</text>
+    <circle cx="60" cy="20" r="2" fill="#aaa6ba"/>
+    <circle cx="60" cy="94" r="2" fill="#aaa6ba"/>
+    <circle cx="23" cy="57" r="2" fill="#aaa6ba"/>
+    <circle cx="97" cy="57" r="2" fill="#aaa6ba"/>
+  </g>
+</svg>
